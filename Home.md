@@ -5,7 +5,7 @@ soccer_analytics is an advanced data analysis tool for professionals, hobbyists,
 ## [MVP Features List](https://github.com/ssmall1/soccer_analytics/wiki/MVP-Features-List)
 List of features needed for the minimum viable product, MVP.
 
-## [API Documentation](https://github.com/pixzzels/Robinhood/wiki/API-Documentation)
+## [API Documentation](https://github.com/ssmall1/soccer_analytics/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
 
 ## [Database Schema](https://github.com/pixzzels/Robinhood/wiki/Database-Schema)
