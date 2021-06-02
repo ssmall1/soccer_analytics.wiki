@@ -1,1 +1,1 @@
-something
+[[/images/wireframes.png|Wire Frames]]
