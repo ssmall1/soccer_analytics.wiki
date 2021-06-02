@@ -7,7 +7,7 @@ This web app uses the following API routes to dynamically update the page to cre
 - PUT /api/users/:id
 
 ## Matches
-#### A logged in user can view matches
+#### A logged in user can view matches and associated analysis
 - GET /api/matches/:match_key
 
 ## Favorites
