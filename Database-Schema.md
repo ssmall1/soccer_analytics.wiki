@@ -1,1 +1,1 @@
-[/images/soccer_analytics-Schema.png|Database Schema]
+[images/soccer_analytics-Schema.png]
