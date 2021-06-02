@@ -20,5 +20,5 @@ This web app uses the following API routes to dynamically update the page to cre
 #### A logged in user can view comments, and create, edit, and delete their own comments
 - GET /api/matches/:id/comments
 - POST /api/matches/:id/comments
-- PUT /api/matches/:id/comments/:id
-- DELETE /api/matches/:id/comments/:id
+- PUT /api/comments/:id
+- DELETE /api/comments/:id
