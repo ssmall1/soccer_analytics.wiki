@@ -8,8 +8,9 @@
 
 ## 2. Hosting on Heroku
 
-## 3. Homepage
-* Displays recent matches and a search function to look for matches.
+## 3. Match & Analysis
+* Displays a field and drop-down menus for filters to apply various statistics to said field.
+* Displays basic statistics such as goals, shots, and passes for each team.
 
 ## 4. Search
 * Simple search tool allowing users to search for games by team name.
@@ -18,9 +19,8 @@
 * Users can edit their profile information.
 * Users can save their favorite matches to their profile page.
 
-## 6. Match & Analysis
-* Displays a field and drop-down menus for filters to apply various statistics to said field.
-* Displays basic statistics such as goals, shots, and passes for each team.
+## 6. Favorites
+* Users can add their favorite matches to a list for later reference
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
