@@ -21,5 +21,6 @@ Routes that return an HTML page that the user can interact with
 - CSS
 - Flask
 - PostgreSQL
+- Chart.js
 - Deployed with Docker
 - Hosting on Heroku
